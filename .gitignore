@@ -1,0 +1,23 @@
+# Node / React
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+
+# Logs
+*.log
+
+# Spring Boot
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
