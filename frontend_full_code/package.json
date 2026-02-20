@@ -1,0 +1,13 @@
+
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "redux": "latest",
+    "@reduxjs/toolkit": "latest",
+    "react-router-dom": "latest",
+    "axios": "latest"
+  }
+}
